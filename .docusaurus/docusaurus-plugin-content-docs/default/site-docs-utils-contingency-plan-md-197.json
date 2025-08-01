@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/contingency-plan",
+  "title": "Contingency plan",
+  "description": "Amount: $30,000.00",
+  "source": "@site/docs/UTILS/contingency-plan.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/contingency-plan",
+  "permalink": "/docs/UTILS/contingency-plan",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/contingency-plan.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Contingency plan and Misc.",
+    "permalink": "/docs/UTILS/contingency-plan-and-misc"
+  },
+  "next": {
+    "title": "Contract Audits and Inspection",
+    "permalink": "/docs/UTILS/contract-audits-and-inspection"
+  }
+}

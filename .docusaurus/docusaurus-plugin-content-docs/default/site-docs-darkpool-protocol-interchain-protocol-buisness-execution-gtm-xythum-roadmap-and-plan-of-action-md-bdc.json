@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "title": "Xythum Roadmap and Plan of Action [priority wise]",
+  "description": "Phase 1: Foundation (Q3 2025)",
+  "source": "@site/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action.md",
+  "sourceDirName": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Use Cases and Target Audience Deep Dive",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/use-cases-target-audience-deep-dive"
+  },
+  "next": {
+    "title": "Xythum target audience",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-target-audience"
+  }
+}

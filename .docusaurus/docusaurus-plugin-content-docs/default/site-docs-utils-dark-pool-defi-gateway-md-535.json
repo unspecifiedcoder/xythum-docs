@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/dark-pool-defi-gateway",
+  "title": "Dark pool based defi gateway",
+  "description": "Executive Summary",
+  "source": "@site/docs/UTILS/dark-pool-defi-gateway.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/dark-pool-defi-gateway",
+  "permalink": "/docs/UTILS/dark-pool-defi-gateway",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/dark-pool-defi-gateway.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Contract Audits and Inspection",
+    "permalink": "/docs/UTILS/contract-audits-and-inspection"
+  },
+  "next": {
+    "title": "Darkpool based layer 2 with encrypted mempool",
+    "permalink": "/docs/UTILS/darkpool-layer2-encrypted-mempool"
+  }
+}

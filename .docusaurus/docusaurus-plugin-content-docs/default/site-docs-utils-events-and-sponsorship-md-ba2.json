@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/events-and-sponsorship",
+  "title": "Events and sponsership",
+  "description": "Amount: $100,000.00",
+  "source": "@site/docs/UTILS/events-and-sponsorship.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/events-and-sponsorship",
+  "permalink": "/docs/UTILS/events-and-sponsorship",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/events-and-sponsorship.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deployment / Testing and Devops",
+    "permalink": "/docs/UTILS/deployment-testing-devops"
+  },
+  "next": {
+    "title": "EXECUTION",
+    "permalink": "/docs/UTILS/execution"
+  }
+}

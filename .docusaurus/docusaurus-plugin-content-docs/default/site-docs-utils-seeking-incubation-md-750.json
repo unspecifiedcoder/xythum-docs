@@ -1,0 +1,20 @@
+{
+  "id": "UTILS/seeking-incubation",
+  "title": "Seeking Incubation",
+  "description": "Incubation Support Requested:",
+  "source": "@site/docs/UTILS/seeking-incubation.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/seeking-incubation",
+  "permalink": "/UTILS/seeking-incubation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/UTILS/seeking-incubation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Fundraising Ask, Use of Funds, and Investment Terms [ PRE SEED ]",
+    "permalink": "/UTILS/fundraising-ask-and-investment-terms"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/owlto-finance",
+  "title": "Owlto Finance",
+  "description": "Total no. of users: 1.6 M",
+  "source": "@site/docs/UTILS/owlto-finance.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/owlto-finance",
+  "permalink": "/docs/UTILS/owlto-finance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/owlto-finance.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Orbiter bridge",
+    "permalink": "/docs/UTILS/orbiter-bridge"
+  },
+  "next": {
+    "title": "Paid Advertising",
+    "permalink": "/docs/UTILS/paid-advertising"
+  }
+}

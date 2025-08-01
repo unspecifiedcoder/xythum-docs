@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/bnb-chain-overview",
+  "title": "BNB CHAIN (1)",
+  "description": "Description",
+  "source": "@site/docs/UTILS/bnb-chain-overview.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/bnb-chain-overview",
+  "permalink": "/docs/UTILS/bnb-chain-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/bnb-chain-overview.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Admistrative Costs",
+    "permalink": "/docs/UTILS/administrative-costs"
+  },
+  "next": {
+    "title": "BRIDGING BITCOIN TO DEXES",
+    "permalink": "/docs/UTILS/bridging-bitcoin-to-dexes"
+  }
+}

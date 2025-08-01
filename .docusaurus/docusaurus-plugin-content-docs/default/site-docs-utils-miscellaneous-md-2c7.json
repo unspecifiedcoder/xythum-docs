@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/miscellaneous",
+  "title": "MISC",
+  "description": "Amount: $1,000,000.00",
+  "source": "@site/docs/UTILS/miscellaneous.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/miscellaneous",
+  "permalink": "/docs/UTILS/miscellaneous",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/miscellaneous.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "MEV RESISTANT ROLLUP SOLUTION ON BNB CHAIN (OZONECHAIN)",
+    "permalink": "/docs/UTILS/mev-resistant-rollup"
+  },
+  "next": {
+    "title": "Multichain",
+    "permalink": "/docs/UTILS/multichain-bridge"
+  }
+}

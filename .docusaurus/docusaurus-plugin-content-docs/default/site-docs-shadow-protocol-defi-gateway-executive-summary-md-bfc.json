@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/executive-summary",
+  "title": "Executive Summary",
+  "description": "The Imperative for a New Interoperability Paradigm:",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/executive-summary.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/executive-summary",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/executive-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/defi-gateway/executive-summary.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Dark pool based defi gateway",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway"
+  },
+  "next": {
+    "title": "Future growth + market sizing",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/future-growth-market-sizing"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/debridge-bridge",
+  "title": "Debridge",
+  "description": "Total no. of users: 535883",
+  "source": "@site/docs/UTILS/debridge-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/debridge-bridge",
+  "permalink": "/docs/UTILS/debridge-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/debridge-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Darkpool based layer 2 with encrypted mempool",
+    "permalink": "/docs/UTILS/darkpool-layer2-encrypted-mempool"
+  },
+  "next": {
+    "title": "Deployment / Testing and Devops",
+    "permalink": "/docs/UTILS/deployment-testing-devops"
+  }
+}

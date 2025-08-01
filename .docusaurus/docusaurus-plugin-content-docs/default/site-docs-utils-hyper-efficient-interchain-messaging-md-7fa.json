@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/hyper-efficient-interchain-messaging",
+  "title": "Darkpool based hyper efficient interchain messaging protocol",
+  "description": "---",
+  "source": "@site/docs/UTILS/hyper-efficient-interchain-messaging.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/hyper-efficient-interchain-messaging",
+  "permalink": "/docs/UTILS/hyper-efficient-interchain-messaging",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/hyper-efficient-interchain-messaging.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "HOUDINI",
+    "permalink": "/docs/UTILS/houdini-bridge"
+  },
+  "next": {
+    "title": "Influencer partnerShip",
+    "permalink": "/docs/UTILS/influencer-partnership"
+  }
+}

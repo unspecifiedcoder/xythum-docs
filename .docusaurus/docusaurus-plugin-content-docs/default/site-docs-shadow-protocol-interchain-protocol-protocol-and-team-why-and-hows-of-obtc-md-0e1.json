@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc",
+  "title": "Why and How’s of Obtc (1)",
+  "description": "- what is it ?",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "UISTEPS (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps"
+  },
+  "next": {
+    "title": "Xythum Comparision Report (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report"
+  }
+}

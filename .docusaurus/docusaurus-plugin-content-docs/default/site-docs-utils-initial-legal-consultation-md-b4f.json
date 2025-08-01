@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/initial-legal-consultation",
+  "title": "Initial Legal Consultation and Compliance",
+  "description": "Amount: $5,000.00",
+  "source": "@site/docs/UTILS/initial-legal-consultation.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/initial-legal-consultation",
+  "permalink": "/docs/UTILS/initial-legal-consultation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/initial-legal-consultation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Infrastructure Costs",
+    "permalink": "/docs/UTILS/infrastructure-costs"
+  },
+  "next": {
+    "title": "Initial Marketing Campaign",
+    "permalink": "/docs/UTILS/initial-marketing-campaign"
+  }
+}

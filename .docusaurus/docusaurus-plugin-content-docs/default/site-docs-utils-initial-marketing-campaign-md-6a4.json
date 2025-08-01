@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/initial-marketing-campaign",
+  "title": "Initial Marketing Campaign",
+  "description": "Amount: $60,000.00",
+  "source": "@site/docs/UTILS/initial-marketing-campaign.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/initial-marketing-campaign",
+  "permalink": "/docs/UTILS/initial-marketing-campaign",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/initial-marketing-campaign.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Initial Legal Consultation and Compliance",
+    "permalink": "/docs/UTILS/initial-legal-consultation"
+  },
+  "next": {
+    "title": "Initial Software Setup Costs",
+    "permalink": "/docs/UTILS/initial-software-setup-costs"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/xythum-docs",
+  "title": "Xythum Docs",
+  "description": "CONFIDENTIAL",
+  "source": "@site/docs/SHADOW-PROTOCOL/xythum-docs.md",
+  "sourceDirName": "SHADOW-PROTOCOL",
+  "slug": "/SHADOW-PROTOCOL/xythum-docs",
+  "permalink": "/docs/SHADOW-PROTOCOL/xythum-docs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/xythum-docs.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Darkpool based layer 2 with encrypted mempool",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool"
+  },
+  "next": {
+    "title": "Token Economics",
+    "permalink": "/docs/TOKENOMICS/token-economics"
+  }
+}

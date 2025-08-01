@@ -1,0 +1,29 @@
+{
+  "id": "SHADOW-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup",
+  "title": "Asset and Context Transfer",
+  "description": "Mechanisms enabling private, cross-chain transfer of assets and smart contract contexts via the Xythum aggregation layer.",
+  "source": "@site/docs/SHADOW-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup.md",
+  "sourceDirName": "SHADOW-PROTOCOL/layer2/MEV Resistant Rollup",
+  "slug": "/SHADOW-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup",
+  "permalink": "/docs/SHADOW-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Asset and Context Transfer",
+    "description": "Mechanisms enabling private, cross-chain transfer of assets and smart contract contexts via the Xythum aggregation layer.",
+    "sidebar_position": 2
+  },
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Xythum L2 Benchmarking and Estimations (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/L2 Benchmarking/xythum-l2-benchmarking-1"
+  },
+  "next": {
+    "title": "MEV IN SPACE (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/MEV-IN-SPACE/mev-in-space-1"
+  }
+}

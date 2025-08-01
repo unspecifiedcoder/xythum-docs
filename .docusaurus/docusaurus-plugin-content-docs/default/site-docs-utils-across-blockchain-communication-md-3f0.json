@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/across-blockchain-communication",
+  "title": "Accross",
+  "description": "Total no. of users: 2067207",
+  "source": "@site/docs/UTILS/across-blockchain-communication.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/across-blockchain-communication",
+  "permalink": "/docs/UTILS/across-blockchain-communication",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/across-blockchain-communication.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "BNB Bridge",
+    "permalink": "/docs/UTILS/BNB Bridge 23c074fb39f681099e38c38784917a84"
+  },
+  "next": {
+    "title": "Admistrative Costs",
+    "permalink": "/docs/UTILS/administrative-costs"
+  }
+}

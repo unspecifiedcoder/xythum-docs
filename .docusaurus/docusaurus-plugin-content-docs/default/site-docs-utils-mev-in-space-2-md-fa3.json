@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/mev-in-space-2",
+  "title": "MEV IN SPACE (2)",
+  "description": "1. DEX & Trading-Related MEV",
+  "source": "@site/docs/UTILS/mev-in-space-2.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/mev-in-space-2",
+  "permalink": "/docs/UTILS/mev-in-space-2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/mev-in-space-2.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Marketing Campaign, Content Creation, Social media marketing, Community building, Media communication, Events, Sponsorships, Salaries",
+    "permalink": "/docs/UTILS/marketing-campaign-content-creation"
+  },
+  "next": {
+    "title": "MEV RESISTANT ROLLUP SOLUTION ON BNB CHAIN (OZONECHAIN)",
+    "permalink": "/docs/UTILS/mev-resistant-rollup"
+  }
+}

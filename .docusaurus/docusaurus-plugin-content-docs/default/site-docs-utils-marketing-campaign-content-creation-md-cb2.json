@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/marketing-campaign-content-creation",
+  "title": "Marketing Campaign, Content Creation, Social media marketing, Community building, Media communication, Events, Sponsorships, Salaries",
+  "description": "Amount: $100,000.00",
+  "source": "@site/docs/UTILS/marketing-campaign-content-creation.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/marketing-campaign-content-creation",
+  "permalink": "/docs/UTILS/marketing-campaign-content-creation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/marketing-campaign-content-creation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Marketting and endorsements",
+    "permalink": "/docs/UTILS/marketing-and-endorsements"
+  },
+  "next": {
+    "title": "MEV IN SPACE (2)",
+    "permalink": "/docs/UTILS/mev-in-space-2"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/bridging-bitcoin-to-dexes",
+  "title": "BRIDGING BITCOIN TO DEXES",
+  "description": "Preface",
+  "source": "@site/docs/UTILS/bridging-bitcoin-to-dexes.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/bridging-bitcoin-to-dexes",
+  "permalink": "/docs/UTILS/bridging-bitcoin-to-dexes",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/bridging-bitcoin-to-dexes.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "BNB CHAIN (1)",
+    "permalink": "/docs/UTILS/bnb-chain-overview"
+  },
+  "next": {
+    "title": "Communication b/w Nodes",
+    "permalink": "/docs/UTILS/communication-between-nodes"
+  }
+}

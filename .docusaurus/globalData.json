@@ -1,0 +1,313 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "xythum-docs",
+          "docs": [
+            {
+              "id": "Darkpool-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway",
+              "path": "/Darkpool-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/darkpool-derivatives/future-darkpool-derivative-products",
+              "path": "/Darkpool-PROTOCOL/darkpool-derivatives/future-darkpool-derivative-products",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/darkpool-derivatives/Realtime CDP/Realtime CDP platform (1) 23c074fb39f68029964ad421d8106b76",
+              "path": "/Darkpool-PROTOCOL/darkpool-derivatives/Realtime CDP/Realtime CDP platform (1) 23c074fb39f68029964ad421d8106b76",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/darkpool-derivatives/Scalable Perp and Clob Design/Scalable perpetual and-options-cLOB-based-design",
+              "path": "/Darkpool-PROTOCOL/darkpool-derivatives/Scalable Perp and Clob Design/Scalable perpetual and-options-cLOB-based-design",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/business-model-revenue-streams-2",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/business-model-revenue-streams-2",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/executive-summary",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/executive-summary",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/future-growth-market-sizing",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/future-growth-market-sizing",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/gtm-strategy-user-acquisition",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/gtm-strategy-user-acquisition",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/kpi-and-financial-projections",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/kpi-and-financial-projections",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/product-roadmap-2025-2030",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/product-roadmap-2025-2030",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/technical-spec",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/technical-spec",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/defi-gateway/use-cases-and-target-audience",
+              "path": "/Darkpool-PROTOCOL/defi-gateway/use-cases-and-target-audience",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/business-model-revenue-streams-2",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/business-model-revenue-streams-2",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/comparison",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/comparison",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/financial-projections",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/financial-projections",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-overview",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-overview",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/node-ecosystem-incentives",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/node-ecosystem-incentives",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/product-roadmap-and-milestones",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/product-roadmap-and-milestones",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/use-cases-target-audience-deep-dive",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/use-cases-target-audience-deep-dive",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-target-audience",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-target-audience",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/architecture",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/architecture",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/executive-summary-1",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/executive-summary-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/governance-model",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/governance-model",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/reward-and-taxation",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/reward-and-taxation",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/team-experience-background-1",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/team-experience-background-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report",
+              "path": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/BNB Chain/bnb-chain",
+              "path": "/Darkpool-PROTOCOL/layer2/BNB Chain/bnb-chain",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4",
+              "path": "/Darkpool-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool",
+              "path": "/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/EXECUTION/execution-1",
+              "path": "/Darkpool-PROTOCOL/layer2/EXECUTION/execution-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/L2 Benchmarking/xythum-l2-benchmarking-1",
+              "path": "/Darkpool-PROTOCOL/layer2/L2 Benchmarking/xythum-l2-benchmarking-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup",
+              "path": "/Darkpool-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/MEV-IN-SPACE/mev-in-space-1",
+              "path": "/Darkpool-PROTOCOL/layer2/MEV-IN-SPACE/mev-in-space-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Darkpool-PROTOCOL/layer2/XYTHUM GTM/xythum-gtm-strategy-1",
+              "path": "/Darkpool-PROTOCOL/layer2/XYTHUM GTM/xythum-gtm-strategy-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "pen-products/xythum-instant-2-party-co-signed-channel",
+              "path": "/pen-products/xythum-instant-2-party-co-signed-channel",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Protocol-AND-Team/executive-summary-2",
+              "path": "/Protocol-AND-Team/executive-summary-2",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Protocol-AND-Team/governance-model-1",
+              "path": "/Protocol-AND-Team/governance-model-1",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Protocol-AND-Team/mvp-stats-2",
+              "path": "/Protocol-AND-Team/mvp-stats-2",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "Protocol-AND-Team/team-experience-background-2",
+              "path": "/Protocol-AND-Team/team-experience-background-2",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "TOKENOMICS/token-economics",
+              "path": "/TOKENOMICS/token-economics",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "TOKENOMICS/xythum-tokenomics",
+              "path": "/TOKENOMICS/xythum-tokenomics",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "UTILS/fundraising-ask-and-investment-terms",
+              "path": "/UTILS/fundraising-ask-and-investment-terms",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "UTILS/seeking-incubation",
+              "path": "/UTILS/seeking-incubation",
+              "sidebar": "xythumSidebar"
+            },
+            {
+              "id": "xythum-docs",
+              "path": "/xythum-docs",
+              "sidebar": "xythumSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "xythumSidebar": {
+              "link": {
+                "path": "/xythum-docs",
+                "label": "Welcome to Xythum Docs"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

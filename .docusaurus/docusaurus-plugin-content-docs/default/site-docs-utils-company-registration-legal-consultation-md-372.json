@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/company-registration-legal-consultation",
+  "title": "Company Registration, Legal Consulation, International Compliance",
+  "description": "Amount: $12,000.00",
+  "source": "@site/docs/UTILS/company-registration-legal-consultation.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/company-registration-legal-consultation",
+  "permalink": "/docs/UTILS/company-registration-legal-consultation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/company-registration-legal-consultation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Community Building",
+    "permalink": "/docs/UTILS/community-building"
+  },
+  "next": {
+    "title": "Company Registration and Legal Fees",
+    "permalink": "/docs/UTILS/company-registration-legal-fees"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams",
+  "title": "Business Model and Revenue Streams",
+  "description": "Xythum's business model is designed to capture value from its position as a foundational, decentralized aggregation layer for the multichain Web3 ecosystem. We will generate revenue through a diversified set of streams, directly tied to the utility and adoption of our core technologies: high-speed asset transfers, private dark pool execution, advanced context transfer (XythumVM/DSL), MPC-as-a-Service (MPCaaS), and AI-enhanced user experiences.  This document outlines our primary and ancillary revenue streams, demonstrating a clear path to profitability and long-term value creation.",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Future Darkpool Derivative products",
+    "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/future-darkpool-derivative-products"
+  },
+  "next": {
+    "title": "Dark pool based defi gateway",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway"
+  }
+}

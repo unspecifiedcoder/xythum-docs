@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool",
+  "title": "Darkpool based layer 2 with encrypted mempool",
+  "description": "MEV RESISTANT ROLLUP SOLUTION ON BNB CHAIN (OZONECHAIN)",
+  "source": "@site/docs/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool.md",
+  "sourceDirName": "Darkpool-PROTOCOL/layer2",
+  "slug": "/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool",
+  "permalink": "/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Xythum Comparision Report (1)",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report"
+  },
+  "next": {
+    "title": "BNB CHAIN",
+    "permalink": "/Darkpool-PROTOCOL/layer2/BNB Chain/bnb-chain"
+  }
+}

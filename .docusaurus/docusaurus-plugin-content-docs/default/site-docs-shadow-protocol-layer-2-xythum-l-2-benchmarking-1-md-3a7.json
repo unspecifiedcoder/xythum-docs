@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/layer2/xythum-l2-benchmarking-1",
+  "title": "Xythum L2 Benchmarking and Estimations (1)",
+  "description": "This document aims to present current development and benchmarks achieved till date by Xythum Labs.",
+  "source": "@site/docs/SHADOW-PROTOCOL/layer2/xythum-l2-benchmarking-1.md",
+  "sourceDirName": "SHADOW-PROTOCOL/layer2",
+  "slug": "/SHADOW-PROTOCOL/layer2/xythum-l2-benchmarking-1",
+  "permalink": "/docs/SHADOW-PROTOCOL/layer2/xythum-l2-benchmarking-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/layer2/xythum-l2-benchmarking-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum GTM strategy (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/xythum-gtm-strategy-1"
+  },
+  "next": {
+    "title": "Token Economics",
+    "permalink": "/docs/TOKENOMICS/token-economics"
+  }
+}

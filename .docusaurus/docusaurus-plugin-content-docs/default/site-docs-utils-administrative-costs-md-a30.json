@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/administrative-costs",
+  "title": "Admistrative Costs",
+  "description": "Amount: $18,000.00",
+  "source": "@site/docs/UTILS/administrative-costs.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/administrative-costs",
+  "permalink": "/docs/UTILS/administrative-costs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/administrative-costs.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Accross",
+    "permalink": "/docs/UTILS/across-blockchain-communication"
+  },
+  "next": {
+    "title": "BNB CHAIN (1)",
+    "permalink": "/docs/UTILS/bnb-chain-overview"
+  }
+}

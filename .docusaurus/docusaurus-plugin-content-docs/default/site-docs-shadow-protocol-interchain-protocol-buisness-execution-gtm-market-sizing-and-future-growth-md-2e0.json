@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth",
+  "title": "Market Sizing and Future potential Growth",
+  "description": "Market Size",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Market",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-overview"
+  },
+  "next": {
+    "title": "Node Ecosystem: Incentives, Staking, and Network Security",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/node-ecosystem-incentives"
+  }
+}

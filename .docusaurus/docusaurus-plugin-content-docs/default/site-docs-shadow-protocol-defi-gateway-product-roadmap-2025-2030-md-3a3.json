@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030",
+  "title": "Product RoadMap (Q4 2025 - Q4 2030)",
+  "description": "Core Principles Driving Roadmap",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "KPI & Financial projections",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/kpi-and-financial-projections"
+  },
+  "next": {
+    "title": "Technical Spec",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/technical-spec"
+  }
+}

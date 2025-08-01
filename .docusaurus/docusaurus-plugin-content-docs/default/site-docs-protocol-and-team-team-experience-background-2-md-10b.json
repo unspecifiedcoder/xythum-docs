@@ -1,0 +1,24 @@
+{
+  "id": "Protocol-AND-Team/team-experience-background-2",
+  "title": "TEAM EXPERIENCE AND BACKGROUND",
+  "description": "---",
+  "source": "@site/docs/Protocol-AND-Team/team-experience-background-2.md",
+  "sourceDirName": "Protocol-AND-Team",
+  "slug": "/Protocol-AND-Team/team-experience-background-2",
+  "permalink": "/Protocol-AND-Team/team-experience-background-2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Protocol-AND-Team/team-experience-background-2.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "STATS ABOUT MVP",
+    "permalink": "/Protocol-AND-Team/mvp-stats-2"
+  },
+  "next": {
+    "title": "Token Economics",
+    "permalink": "/TOKENOMICS/token-economics"
+  }
+}

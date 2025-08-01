@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/xythum-l2-benchmarking-4",
+  "title": "Xythum L2 Benchmarking and Estimations",
+  "description": "This document aims to present current development and benchmarks achieved till date by Xythum Labs.",
+  "source": "@site/docs/UTILS/xythum-l2-benchmarking-4.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/xythum-l2-benchmarking-4",
+  "permalink": "/docs/UTILS/xythum-l2-benchmarking-4",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/xythum-l2-benchmarking-4.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum L2 Benchmarking and Estimations",
+    "permalink": "/docs/UTILS/xythum-l2-benchmarking-3"
+  },
+  "next": {
+    "title": "Xythum Instant: A 2-Party Co-signed Channel for 0-Confirmation Bitcoin Swaps",
+    "permalink": "/docs/pen-products/xythum-instant-2-party-co-signed-channel"
+  }
+}

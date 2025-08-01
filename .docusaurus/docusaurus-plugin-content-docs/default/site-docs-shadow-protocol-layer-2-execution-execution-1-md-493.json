@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/layer2/EXECUTION/execution-1",
+  "title": "EXECUTION",
+  "description": "---",
+  "source": "@site/docs/SHADOW-PROTOCOL/layer2/EXECUTION/execution-1.md",
+  "sourceDirName": "SHADOW-PROTOCOL/layer2/EXECUTION",
+  "slug": "/SHADOW-PROTOCOL/layer2/EXECUTION/execution-1",
+  "permalink": "/docs/SHADOW-PROTOCOL/layer2/EXECUTION/execution-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/layer2/EXECUTION/execution-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Xythum L2 Benchmarking and Estimations",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4"
+  },
+  "next": {
+    "title": "Xythum L2 Benchmarking and Estimations (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/L2 Benchmarking/xythum-l2-benchmarking-1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/utilities-and-internet",
+  "title": "Utilities and internet",
+  "description": "Amount: $10,000.00",
+  "source": "@site/docs/UTILS/utilities-and-internet.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/utilities-and-internet",
+  "permalink": "/docs/UTILS/utilities-and-internet",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/utilities-and-internet.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Untitled",
+    "permalink": "/docs/UTILS/untitled-5"
+  },
+  "next": {
+    "title": "Website and App Development",
+    "permalink": "/docs/UTILS/website-and-app-development"
+  }
+}

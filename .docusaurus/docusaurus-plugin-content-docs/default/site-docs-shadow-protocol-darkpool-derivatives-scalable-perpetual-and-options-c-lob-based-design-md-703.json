@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/darkpool-derivatives/Scalable perpetual and-options-cLOB-based-design",
+  "title": "Scalable perpetual and options cLOB based design (1)",
+  "description": "Aethelred Derivatives Exchange (ADEX) is a decentralized protocol designed to be deployed on the RISEChain, offering a high-performance, scalable Central Limit Order Book (CLOB) for trading perpetual swaps and options. A core innovation of ADEX is the integration of Liquidity Provider (LP) vaults that underwrite options listed on the CLOB, with automated delta hedging mechanisms utilizing the ADEX perpetuals CLOB itself. This creates a capital-efficient, symbiotic ecosystem for sophisticated derivatives trading and liquidity provision.",
+  "source": "@site/docs/SHADOW-PROTOCOL/darkpool-derivatives/Scalable perpetual and-options-cLOB-based-design.md",
+  "sourceDirName": "SHADOW-PROTOCOL/darkpool-derivatives",
+  "slug": "/SHADOW-PROTOCOL/darkpool-derivatives/Scalable perpetual and-options-cLOB-based-design",
+  "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/Scalable perpetual and-options-cLOB-based-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/darkpool-derivatives/Scalable perpetual and-options-cLOB-based-design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Realtime CDP platform (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/Realtime CDP platform (1) 23c074fb39f68029964ad421d8106b76"
+  },
+  "next": {
+    "title": "A Hybrid Dark Pool and Private DeFi Gateway on RISEChain (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/hybrid-dark-pool-ris-gateway"
+  }
+}

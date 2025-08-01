@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/logo-design",
+  "title": "Logo Design",
+  "description": "Amount: $1,000.00",
+  "source": "@site/docs/UTILS/logo-design.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/logo-design",
+  "permalink": "/docs/UTILS/logo-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/logo-design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "listing",
+    "permalink": "/docs/UTILS/listing"
+  },
+  "next": {
+    "title": "Mainnet-Product-Testing",
+    "permalink": "/docs/UTILS/mainnet-product-testing"
+  }
+}

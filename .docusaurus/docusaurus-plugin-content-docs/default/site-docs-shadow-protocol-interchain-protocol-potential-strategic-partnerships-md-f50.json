@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/potential-strategic-partnerships",
+  "title": "Potential Strategic Partnerships and Use Cases",
+  "description": "CHAINS",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/potential-strategic-partnerships.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/potential-strategic-partnerships",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/potential-strategic-partnerships",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/potential-strategic-partnerships.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Node Ecosystem: Incentives, Staking, and Network Security",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/node-ecosystem-incentives"
+  },
+  "next": {
+    "title": "Product Roadmap and Milestones",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/product-roadmap-and-milestones"
+  }
+}

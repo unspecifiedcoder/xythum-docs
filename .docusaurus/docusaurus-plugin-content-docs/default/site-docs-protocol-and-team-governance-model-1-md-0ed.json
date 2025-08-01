@@ -1,0 +1,24 @@
+{
+  "id": "Protocol-AND-Team/governance-model-1",
+  "title": "Governance Model (1)",
+  "description": "1. Token-Based Governance",
+  "source": "@site/docs/Protocol-AND-Team/governance-model-1.md",
+  "sourceDirName": "Protocol-AND-Team",
+  "slug": "/Protocol-AND-Team/governance-model-1",
+  "permalink": "/Protocol-AND-Team/governance-model-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Protocol-AND-Team/governance-model-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Executive Summary",
+    "permalink": "/Protocol-AND-Team/executive-summary-2"
+  },
+  "next": {
+    "title": "STATS ABOUT MVP",
+    "permalink": "/Protocol-AND-Team/mvp-stats-2"
+  }
+}

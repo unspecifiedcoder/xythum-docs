@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report",
+  "title": "Xythum Comparision Report (1)",
+  "description": "---",
+  "source": "@site/docs/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report.md",
+  "sourceDirName": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report",
+  "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Why and How’s of Obtc (1)",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc"
+  },
+  "next": {
+    "title": "Darkpool based layer 2 with encrypted mempool",
+    "permalink": "/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool"
+  }
+}

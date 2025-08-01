@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy",
+  "title": "Go-to-Market Strategy and User Acquisition",
+  "description": "Our GTM strategy is built upon the following interconnected pillars:",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Financial Projections and Key Performance Indicators (KPIs)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/financial-projections"
+  },
+  "next": {
+    "title": "Market",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-overview"
+  }
+}

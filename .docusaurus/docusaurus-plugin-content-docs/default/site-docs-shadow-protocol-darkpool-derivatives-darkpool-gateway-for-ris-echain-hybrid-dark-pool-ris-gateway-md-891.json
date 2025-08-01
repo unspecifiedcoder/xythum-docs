@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway",
+  "title": "A Hybrid Dark Pool and Private DeFi Gateway on RISEChain (1)",
+  "description": "RFP (RISEChain Foundation Proposal) - 00X",
+  "source": "@site/docs/SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway.md",
+  "sourceDirName": "SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain",
+  "slug": "/SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway",
+  "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Future Darkpool Derivative products",
+    "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/future-darkpool-derivative-products"
+  },
+  "next": {
+    "title": "Realtime CDP platform (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/darkpool-derivatives/Realtime CDP/Realtime CDP platform (1) 23c074fb39f68029964ad421d8106b76"
+  }
+}

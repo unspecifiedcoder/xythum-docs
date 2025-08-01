@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps",
+  "title": "UISTEPS (1)",
+  "description": "Below steps describe how orders are executed in xythum Labs",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "TEAM EXPERIENCE AND BACKGROUND (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/team-experience-background-1"
+  },
+  "next": {
+    "title": "Why and How’s of Obtc (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc"
+  }
+}

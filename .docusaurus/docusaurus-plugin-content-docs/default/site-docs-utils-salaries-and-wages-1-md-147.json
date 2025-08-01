@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/salaries-and-wages-1",
+  "title": "Salaries and Wages",
+  "description": "Amount: $353,000.00",
+  "source": "@site/docs/UTILS/salaries-and-wages-1.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/salaries-and-wages-1",
+  "permalink": "/docs/UTILS/salaries-and-wages-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/salaries-and-wages-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ronin Bridge",
+    "permalink": "/docs/UTILS/ronin-bridge"
+  },
+  "next": {
+    "title": "salaries and wages",
+    "permalink": "/docs/UTILS/salaries-and-wages-2"
+  }
+}

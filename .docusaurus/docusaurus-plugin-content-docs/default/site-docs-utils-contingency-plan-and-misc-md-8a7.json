@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/contingency-plan-and-misc",
+  "title": "Contingency plan and Misc.",
+  "description": "Amount: $10,000.00",
+  "source": "@site/docs/UTILS/contingency-plan-and-misc.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/contingency-plan-and-misc",
+  "permalink": "/docs/UTILS/contingency-plan-and-misc",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/contingency-plan-and-misc.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Content Creation",
+    "permalink": "/docs/UTILS/content-creation"
+  },
+  "next": {
+    "title": "Contingency plan",
+    "permalink": "/docs/UTILS/contingency-plan"
+  }
+}

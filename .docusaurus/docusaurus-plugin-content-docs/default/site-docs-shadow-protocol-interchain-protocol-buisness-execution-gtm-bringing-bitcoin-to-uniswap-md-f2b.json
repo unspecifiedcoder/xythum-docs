@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap",
+  "title": "Bringing Bitcoin To Uniswap",
+  "description": "Preface",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "BRIDGING BITCOIN TO DEXES",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes"
+  },
+  "next": {
+    "title": "Business Model and Revenue Streams",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/business-model-revenue-streams-2"
+  }
+}

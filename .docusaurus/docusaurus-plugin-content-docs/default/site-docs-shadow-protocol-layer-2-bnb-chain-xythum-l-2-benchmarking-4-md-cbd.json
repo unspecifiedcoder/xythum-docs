@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4",
+  "title": "Xythum L2 Benchmarking and Estimations",
+  "description": "This document aims to present current development and benchmarks achieved till date by Xythum Labs.",
+  "source": "@site/docs/SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4.md",
+  "sourceDirName": "SHADOW-PROTOCOL/layer2/BNB Chain",
+  "slug": "/SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4",
+  "permalink": "/docs/SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "BNB CHAIN",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/BNB Chain/bnb-chain"
+  },
+  "next": {
+    "title": "EXECUTION",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/EXECUTION/execution-1"
+  }
+}

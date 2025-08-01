@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/stargate-bridge",
+  "title": "STARGATE",
+  "description": "Total no. of users: 3577497",
+  "source": "@site/docs/UTILS/stargate-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/stargate-bridge",
+  "permalink": "/docs/UTILS/stargate-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/stargate-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Social Media Marketing",
+    "permalink": "/docs/UTILS/social-media-marketing"
+  },
+  "next": {
+    "title": "strategic partner alliances",
+    "permalink": "/docs/UTILS/strategic-partner-alliances"
+  }
+}

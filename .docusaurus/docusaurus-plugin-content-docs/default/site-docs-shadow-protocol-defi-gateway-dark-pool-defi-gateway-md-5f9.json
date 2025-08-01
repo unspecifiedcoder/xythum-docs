@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "title": "Dark pool based defi gateway",
+  "description": "Executive Summary",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/defi-gateway/dark-pool-defi-gateway.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Business Model and Revenue Streams",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/business-model-revenue-streams-2"
+  },
+  "next": {
+    "title": "Executive Summary",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/executive-summary"
+  }
+}

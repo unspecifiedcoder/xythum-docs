@@ -1,0 +1,10 @@
+﻿Product,Total no. of users,Daily active users,Daily tx volume,Monthly volume,Tx Fee,Degree of Decentralization,Tx speed,Total volume 
+STARGATE,3577497,8.74k,20.42M,1.1B,0.06,10 - 11 (self hosted),15 minutes,25484420008
+THORCHAIN,112276,216,4.24M,400 M,0 - 10%,12,few seconds up to an hour,
+WORMHOLE,115619,531,6.7M,303.5M,1-3%,2/3,few seconds to a day,
+HOUDINI,NA,0,0,0,0.2% – 0.5%,NA,3 to 40 minutes,661 Million
+Owlto Finance,1.6 M,"46,000 (July) ( 0 in recent week )",0,0,0.01 - 0.1,NA (dependent on chainlink),15-30 seconds (minutes in some cases),
+Orbiter bridge,2353449,102,44.36k,4.23M,0.03 - 0.3%,N A (aiming to be complete decentralized) decentralization not disclosed Might be running with single maker as of now,10-30 seconds,
+HOP,"2000000, around",75,$845.9k,16.93M,0.02% - 0.08%,,4 min to 60 minutes,5.8 Billion
+Accross,2067207,1.42k,43.36M,941.43M,.05%,,1–4 minutes,"11,984,991,869"
+Debridge,535883,22,1.25k,240.38k,0.001 ETH + 0.04%,8/12,2-10 secs,"4,061,939,878.48"

@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/bringing-bitcoin-to-uniswap",
+  "title": "Bringing Bitcoin To Uniswap",
+  "description": "Preface",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/bringing-bitcoin-to-uniswap.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/bringing-bitcoin-to-uniswap",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/bringing-bitcoin-to-uniswap",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/bringing-bitcoin-to-uniswap.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum Comparision Report (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report"
+  },
+  "next": {
+    "title": "Business model and revenue streams",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/business-model-revenue-streams-2"
+  }
+}

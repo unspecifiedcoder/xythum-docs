@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/office-rent",
+  "title": "Office Rent",
+  "description": "Amount: $60,000.00",
+  "source": "@site/docs/UTILS/office-rent.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/office-rent",
+  "permalink": "/docs/UTILS/office-rent",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/office-rent.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Nomad Bridge",
+    "permalink": "/docs/UTILS/nomad-bridge"
+  },
+  "next": {
+    "title": "Office supplies and Equipment",
+    "permalink": "/docs/UTILS/office-supplies-equipment"
+  }
+}

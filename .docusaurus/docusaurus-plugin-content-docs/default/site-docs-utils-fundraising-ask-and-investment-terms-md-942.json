@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/fundraising-ask-and-investment-terms",
+  "title": "Fundraising Ask, Use of Funds, and Investment Terms [ PRE SEED ]",
+  "description": "USE OF FUNDS",
+  "source": "@site/docs/UTILS/fundraising-ask-and-investment-terms.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/fundraising-ask-and-investment-terms",
+  "permalink": "/UTILS/fundraising-ask-and-investment-terms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/UTILS/fundraising-ask-and-investment-terms.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Xythum (THUM) Tokenomics: Utility, Distribution, and Incentives",
+    "permalink": "/TOKENOMICS/xythum-tokenomics"
+  },
+  "next": {
+    "title": "Seeking Incubation",
+    "permalink": "/UTILS/seeking-incubation"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes",
+  "title": "Communication b/w Nodes",
+  "description": "- must use noise channels ECDH (FHE) - snow",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Asset And Xontext (context) Transfers ( 1  )",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers"
+  },
+  "next": {
+    "title": "Executive Summary (1)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/executive-summary-1"
+  }
+}

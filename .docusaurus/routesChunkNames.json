@@ -1,0 +1,286 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/-456": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/-622": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---22-d-307"
+  },
+  "/-903": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/Darkpool-PROTOCOL/darkpool-derivatives/Darkpool Gateway for RISEchain/hybrid-dark-pool-ris-gateway-717": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-darkpool-derivatives-darkpool-gateway-for-ris-echain-hybrid-dark-pool-ris-gateway-0-da-fd9"
+  },
+  "/Darkpool-PROTOCOL/darkpool-derivatives/future-darkpool-derivative-products-d60": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-darkpool-derivatives-future-darkpool-derivative-productsf-67-744"
+  },
+  "/Darkpool-PROTOCOL/darkpool-derivatives/Realtime CDP/Realtime CDP platform (1) 23c074fb39f68029964ad421d8106b76-077": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-darkpool-derivatives-realtime-cdp-realtime-cdp-platform-1-23-c-074-fb-39-f-68029964-ad-421-d-8106-b-76-c-2-c-3b3"
+  },
+  "/Darkpool-PROTOCOL/darkpool-derivatives/Scalable Perp and Clob Design/Scalable perpetual and-options-cLOB-based-design-080": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-darkpool-derivatives-scalable-perp-and-clob-design-scalable-perpetual-and-options-c-lob-based-designe-56-cab"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/business-model-revenue-streams-2-420": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-business-model-revenue-streams-2370-2ae"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway-6e8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-dark-pool-defi-gateway-5-fa-097"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/executive-summary-64e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-executive-summary-596-3af"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/future-growth-market-sizing-998": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-future-growth-market-sizingcab-f5c"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/gtm-strategy-user-acquisition-55b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-gtm-strategy-user-acquisitione-02-a46"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/kpi-and-financial-projections-8d7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-kpi-and-financial-projectionsaeb-e97"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/product-roadmap-2025-2030-e44": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-product-roadmap-2025-2030324-0ee"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/technical-spec-940": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-technical-spec-2-fb-477"
+  },
+  "/Darkpool-PROTOCOL/defi-gateway/use-cases-and-target-audience-432": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-defi-gateway-use-cases-and-target-audience-965-be1"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes-5da": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-bridging-bitcoin-to-dexes-144-e15"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap-051": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-bringing-bitcoin-to-uniswap-971-840"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/business-model-revenue-streams-2-269": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-business-model-revenue-streams-2-ce-2-921"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/comparison-020": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-comparisonda-3-37a"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/financial-projections-ba6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-financial-projections-399-019"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/go-to-market-strategy-d5f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-go-to-market-strategy-5-b-7-f81"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-overview-e2a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-market-overviewa-24-73e"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/market-sizing-and-future-growth-500": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-market-sizing-and-future-growtha-4-b-64b"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/node-ecosystem-incentives-f05": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-node-ecosystem-incentivescf-5-c89"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships-d1e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-potential-strategic-partnerships-6-ae-d16"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/product-roadmap-and-milestones-782": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-product-roadmap-and-milestonesb-12-cb3"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/use-cases-target-audience-deep-dive-9c0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-use-cases-target-audience-deep-dive-905-b15"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action-9dd": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-xythum-roadmap-and-plan-of-actionbdc-0b4"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-target-audience-df7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-buisness-execution-gtm-xythum-target-audienceb-43-fde"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging-44e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-hyper-efficient-interchain-messaging-567-483"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/architecture-c43": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-architecturee-48-4d7"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers-9b8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-asset-and-context-transfers-309-86a"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes-df8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-communication-between-nodes-94-e-9c1"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/executive-summary-1-f60": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-executive-summary-1751-88c"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/governance-model-126": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-governance-model-221-9e4"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1-b90": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-mvp-stats-16-bc-224"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/reward-and-taxation-5e8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-reward-and-taxation-4-f-5-336"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/team-experience-background-1-ff4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-team-experience-background-13-ee-0b9"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/ui-steps-408": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-ui-stepse-59-43d"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/why-and-hows-of-obtc-0f9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-why-and-hows-of-obtc-957-6b8"
+  },
+  "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/xythum-comparison-report-aa0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-interchain-protocol-protocol-and-team-xythum-comparison-reportf-71-d20"
+  },
+  "/Darkpool-PROTOCOL/layer2/BNB Chain/bnb-chain-322": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-bnb-chain-bnb-chain-9-e-5-779"
+  },
+  "/Darkpool-PROTOCOL/layer2/BNB Chain/xythum-l2-benchmarking-4-c07": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-bnb-chain-xythum-l-2-benchmarking-48-b-1-4bd"
+  },
+  "/Darkpool-PROTOCOL/layer2/darkpool-layer2-encrypted-mempool-bae": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-darkpool-layer-2-encrypted-mempoolc-38-f0b"
+  },
+  "/Darkpool-PROTOCOL/layer2/EXECUTION/execution-1-876": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-execution-execution-1-cfb-788"
+  },
+  "/Darkpool-PROTOCOL/layer2/L2 Benchmarking/xythum-l2-benchmarking-1-409": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-l-2-benchmarking-xythum-l-2-benchmarking-178-e-9cf"
+  },
+  "/Darkpool-PROTOCOL/layer2/MEV Resistant Rollup/mev-resistant-rollup-bf1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-mev-resistant-rollup-mev-resistant-rollup-7-d-3-1a4"
+  },
+  "/Darkpool-PROTOCOL/layer2/MEV-IN-SPACE/mev-in-space-1-e4e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-mev-in-space-mev-in-space-13-f-4-29d"
+  },
+  "/Darkpool-PROTOCOL/layer2/XYTHUM GTM/xythum-gtm-strategy-1-0ed": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-darkpool-protocol-layer-2-xythum-gtm-xythum-gtm-strategy-119-c-f4d"
+  },
+  "/pen-products/xythum-instant-2-party-co-signed-channel-980": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-pen-products-xythum-instant-2-party-co-signed-channelcc-0-498"
+  },
+  "/Protocol-AND-Team/executive-summary-2-ea8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-protocol-and-team-executive-summary-2-a-6-c-c00"
+  },
+  "/Protocol-AND-Team/governance-model-1-44e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-protocol-and-team-governance-model-10-ed-144"
+  },
+  "/Protocol-AND-Team/mvp-stats-2-e8d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-protocol-and-team-mvp-stats-2-bf-5-3d2"
+  },
+  "/Protocol-AND-Team/team-experience-background-2-302": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-protocol-and-team-team-experience-background-210-b-15f"
+  },
+  "/TOKENOMICS/token-economics-d47": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tokenomics-token-economics-249-a1c"
+  },
+  "/TOKENOMICS/xythum-tokenomics-4e7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tokenomics-xythum-tokenomics-51-b-65e"
+  },
+  "/UTILS/fundraising-ask-and-investment-terms-244": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-utils-fundraising-ask-and-investment-terms-942-328"
+  },
+  "/UTILS/seeking-incubation-b64": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-utils-seeking-incubation-750-72e"
+  },
+  "/xythum-docs-d8a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-xythum-docs-5-d-1-8d4"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/listing",
+  "title": "listing",
+  "description": "Amount: $2,000,000.00",
+  "source": "@site/docs/UTILS/listing.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/listing",
+  "permalink": "/docs/UTILS/listing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/listing.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Liquidity for Token pool",
+    "permalink": "/docs/UTILS/liquidity-for-token-pool"
+  },
+  "next": {
+    "title": "Logo Design",
+    "permalink": "/docs/UTILS/logo-design"
+  }
+}

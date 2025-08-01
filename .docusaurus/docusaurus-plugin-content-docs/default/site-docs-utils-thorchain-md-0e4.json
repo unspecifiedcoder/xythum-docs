@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/thorchain",
+  "title": "THORCHAIN",
+  "description": "Total no. of users: 112276",
+  "source": "@site/docs/UTILS/thorchain.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/thorchain",
+  "permalink": "/docs/UTILS/thorchain",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/thorchain.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "strategic partner alliances",
+    "permalink": "/docs/UTILS/strategic-partner-alliances"
+  },
+  "next": {
+    "title": "Token Generation Event",
+    "permalink": "/docs/UTILS/token-generation-event"
+  }
+}

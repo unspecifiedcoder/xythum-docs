@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/xythum-gtm-strategy-2",
+  "title": "Xythum GTM strategy (2)",
+  "description": "Vision : To establish Xythum as the premier Dark Pool-based, MEV-resistant Layer 2 on BNB Chain, enabling fair, private, and efficient trading for all web3 users.",
+  "source": "@site/docs/UTILS/xythum-gtm-strategy-2.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/xythum-gtm-strategy-2",
+  "permalink": "/docs/UTILS/xythum-gtm-strategy-2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/xythum-gtm-strategy-2.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum Docs",
+    "permalink": "/docs/UTILS/xythum-docs"
+  },
+  "next": {
+    "title": "Xythum Initial (Operational Budget 6 months Runway)",
+    "permalink": "/docs/UTILS/xythum-initial-operational-budget"
+  }
+}

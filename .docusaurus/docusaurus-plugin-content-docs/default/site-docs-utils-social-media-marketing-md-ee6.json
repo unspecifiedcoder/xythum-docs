@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/social-media-marketing",
+  "title": "Social Media Marketing",
+  "description": "Amount: $200,000.00",
+  "source": "@site/docs/UTILS/social-media-marketing.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/social-media-marketing",
+  "permalink": "/docs/UTILS/social-media-marketing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/social-media-marketing.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Seeking Incubation",
+    "permalink": "/docs/UTILS/seeking-incubation"
+  },
+  "next": {
+    "title": "STARGATE",
+    "permalink": "/docs/UTILS/stargate-bridge"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/comparison",
+  "title": "Comparison",
+  "description": "download.png",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/comparison.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/comparison",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/comparison",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/comparison.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Business model and revenue streams",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/business-model-revenue-streams-2"
+  },
+  "next": {
+    "title": "Financial Projections and Key Performance Indicators (KPIs)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/financial-projections"
+  }
+}

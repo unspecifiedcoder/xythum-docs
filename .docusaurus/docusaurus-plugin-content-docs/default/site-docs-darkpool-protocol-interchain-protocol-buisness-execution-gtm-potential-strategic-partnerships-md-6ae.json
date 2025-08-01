@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships",
+  "title": "Potential Strategic Partnerships and Use Cases",
+  "description": "CHAINS",
+  "source": "@site/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships.md",
+  "sourceDirName": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships",
+  "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/potential-strategic-partnerships.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Node Ecosystem: Incentives, Staking, and Network Security",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/node-ecosystem-incentives"
+  },
+  "next": {
+    "title": "Product Roadmap and Milestones",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/product-roadmap-and-milestones"
+  }
+}

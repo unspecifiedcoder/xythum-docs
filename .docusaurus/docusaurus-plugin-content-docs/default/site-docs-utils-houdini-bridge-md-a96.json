@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/houdini-bridge",
+  "title": "HOUDINI",
+  "description": "Total no. of users: NA",
+  "source": "@site/docs/UTILS/houdini-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/houdini-bridge",
+  "permalink": "/docs/UTILS/houdini-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/houdini-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "HOP",
+    "permalink": "/docs/UTILS/hop-bridge"
+  },
+  "next": {
+    "title": "Darkpool based hyper efficient interchain messaging protocol",
+    "permalink": "/docs/UTILS/hyper-efficient-interchain-messaging"
+  }
+}

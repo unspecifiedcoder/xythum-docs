@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1",
+  "title": "STATS ABOUT MVP",
+  "description": "We have a our v1 MVP released for our community user base to test our platform. Here is more information about the MVP",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/mvp-stats-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Governance Model",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/governance-model"
+  },
+  "next": {
+    "title": "Reward and Taxation (2)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Protocol_and_Team/reward-and-taxation"
+  }
+}

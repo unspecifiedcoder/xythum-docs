@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging",
+  "title": "Darkpool based hyper efficient interchain messaging protocol",
+  "description": "---",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Use cases and target audience",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience"
+  },
+  "next": {
+    "title": "BRIDGING BITCOIN TO DEXES",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/feature-integration",
+  "title": "Feature Integration",
+  "description": "Amount: $200,000.00",
+  "source": "@site/docs/UTILS/feature-integration.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/feature-integration",
+  "permalink": "/docs/UTILS/feature-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/feature-integration.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Expansion Inititaties",
+    "permalink": "/docs/UTILS/expansion-initiatives"
+  },
+  "next": {
+    "title": "Fundraising Ask, Use of Funds, and Investment Terms [ PRE SEED ]",
+    "permalink": "/docs/UTILS/fundraising-ask-and-investment-terms"
+  }
+}

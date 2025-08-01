@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/wormhole-bridge",
+  "title": "Wormhole Bridge",
+  "description": "drawbacks: same tags",
+  "source": "@site/docs/UTILS/wormhole-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/wormhole-bridge",
+  "permalink": "/docs/UTILS/wormhole-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/wormhole-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "WORMHOLE",
+    "permalink": "/docs/UTILS/wormhole-bridge-2"
+  },
+  "next": {
+    "title": "Xythum Docs",
+    "permalink": "/docs/UTILS/xythum-docs"
+  }
+}

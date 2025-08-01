@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "title": "Xythum Roadmap and Plan of Action [priority wise]",
+  "description": "Phase 1: Foundation (Q3 2025)",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-roadmap-and-plan-of-action.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Use Cases and Target Audience Deep Dive",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/use-cases-target-audience-deep-dive"
+  },
+  "next": {
+    "title": "Xythum target audience",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/xythum-target-audience"
+  }
+}

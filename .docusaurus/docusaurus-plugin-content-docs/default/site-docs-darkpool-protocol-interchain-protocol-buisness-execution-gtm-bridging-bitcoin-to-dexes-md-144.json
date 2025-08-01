@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes",
+  "title": "BRIDGING BITCOIN TO DEXES",
+  "description": "Preface",
+  "source": "@site/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes.md",
+  "sourceDirName": "Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM",
+  "slug": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes",
+  "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bridging-bitcoin-to-dexes.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Darkpool based hyper efficient interchain messaging protocol",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging"
+  },
+  "next": {
+    "title": "Bringing Bitcoin To Uniswap",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Buisness,Execution&GTM/bringing-bitcoin-to-uniswap"
+  }
+}

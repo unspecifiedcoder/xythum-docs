@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/expansion-initiatives",
+  "title": "Expansion Inititaties",
+  "description": "Amount: $10,000.00",
+  "source": "@site/docs/UTILS/expansion-initiatives.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/expansion-initiatives",
+  "permalink": "/docs/UTILS/expansion-initiatives",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/expansion-initiatives.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "EXECUTION",
+    "permalink": "/docs/UTILS/execution"
+  },
+  "next": {
+    "title": "Feature Integration",
+    "permalink": "/docs/UTILS/feature-integration"
+  }
+}

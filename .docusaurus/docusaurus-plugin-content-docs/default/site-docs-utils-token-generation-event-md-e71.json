@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/token-generation-event",
+  "title": "Token Generation Event",
+  "description": "Amount: $100,000.00",
+  "source": "@site/docs/UTILS/token-generation-event.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/token-generation-event",
+  "permalink": "/docs/UTILS/token-generation-event",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/token-generation-event.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "THORCHAIN",
+    "permalink": "/docs/UTILS/thorchain"
+  },
+  "next": {
+    "title": "Travel Expenses",
+    "permalink": "/docs/UTILS/travel-expenses-1"
+  }
+}

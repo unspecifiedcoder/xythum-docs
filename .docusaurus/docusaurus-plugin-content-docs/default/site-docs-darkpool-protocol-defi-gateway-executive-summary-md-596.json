@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/defi-gateway/executive-summary",
+  "title": "Executive Summary",
+  "description": "The Imperative for a New Interoperability Paradigm:",
+  "source": "@site/docs/Darkpool-PROTOCOL/defi-gateway/executive-summary.md",
+  "sourceDirName": "Darkpool-PROTOCOL/defi-gateway",
+  "slug": "/Darkpool-PROTOCOL/defi-gateway/executive-summary",
+  "permalink": "/Darkpool-PROTOCOL/defi-gateway/executive-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/defi-gateway/executive-summary.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Dark pool based defi gateway",
+    "permalink": "/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway"
+  },
+  "next": {
+    "title": "Future growth + market sizing",
+    "permalink": "/Darkpool-PROTOCOL/defi-gateway/future-growth-market-sizing"
+  }
+}

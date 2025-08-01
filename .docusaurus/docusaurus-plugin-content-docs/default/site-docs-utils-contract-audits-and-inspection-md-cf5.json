@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/contract-audits-and-inspection",
+  "title": "Contract Audits and Inspection",
+  "description": "Amount: $150,000.00",
+  "source": "@site/docs/UTILS/contract-audits-and-inspection.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/contract-audits-and-inspection",
+  "permalink": "/docs/UTILS/contract-audits-and-inspection",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/contract-audits-and-inspection.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Contingency plan",
+    "permalink": "/docs/UTILS/contingency-plan"
+  },
+  "next": {
+    "title": "Dark pool based defi gateway",
+    "permalink": "/docs/UTILS/dark-pool-defi-gateway"
+  }
+}

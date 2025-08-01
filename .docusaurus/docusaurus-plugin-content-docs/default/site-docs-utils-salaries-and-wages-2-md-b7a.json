@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/salaries-and-wages-2",
+  "title": "salaries and wages",
+  "description": "Amount: $1,450,000.00",
+  "source": "@site/docs/UTILS/salaries-and-wages-2.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/salaries-and-wages-2",
+  "permalink": "/docs/UTILS/salaries-and-wages-2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/salaries-and-wages-2.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Salaries and Wages",
+    "permalink": "/docs/UTILS/salaries-and-wages-1"
+  },
+  "next": {
+    "title": "Security Audits",
+    "permalink": "/docs/UTILS/security-audits"
+  }
+}

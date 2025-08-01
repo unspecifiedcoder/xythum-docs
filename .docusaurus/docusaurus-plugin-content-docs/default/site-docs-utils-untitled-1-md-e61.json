@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/untitled-1",
+  "title": "Untitled",
+  "description": "",
+  "source": "@site/docs/UTILS/untitled-1.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/untitled-1",
+  "permalink": "/docs/UTILS/untitled-1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/untitled-1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "architecture of a Trustless Decentralized Aggregation Layer (1)",
+    "permalink": "/docs/UTILS/trustless-decentralized-architecture"
+  },
+  "next": {
+    "title": "Untitled",
+    "permalink": "/docs/UTILS/untitled-3"
+  }
+}

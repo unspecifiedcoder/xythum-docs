@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/xythum-initial-operational-budget",
+  "title": "Xythum Initial (Operational Budget 6 months Runway)",
+  "description": "Income Tracker (1)",
+  "source": "@site/docs/UTILS/xythum-initial-operational-budget.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/xythum-initial-operational-budget",
+  "permalink": "/docs/UTILS/xythum-initial-operational-budget",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/xythum-initial-operational-budget.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum GTM strategy (2)",
+    "permalink": "/docs/UTILS/xythum-gtm-strategy-2"
+  },
+  "next": {
+    "title": "Xythum L2 Benchmarking and Estimations (2)",
+    "permalink": "/docs/UTILS/xythum-l2-benchmarking-2"
+  }
+}

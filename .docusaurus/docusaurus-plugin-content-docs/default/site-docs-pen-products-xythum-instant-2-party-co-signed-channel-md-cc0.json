@@ -1,0 +1,24 @@
+{
+  "id": "pen-products/xythum-instant-2-party-co-signed-channel",
+  "title": "Xythum Instant: A 2-Party Co-signed Channel for 0-Confirmation Bitcoin Swaps",
+  "description": "| Created: | 2025-07-26 |",
+  "source": "@site/docs/pen-products/xythum-instant-2-party-co-signed-channel.md",
+  "sourceDirName": "pen-products",
+  "slug": "/pen-products/xythum-instant-2-party-co-signed-channel",
+  "permalink": "/pen-products/xythum-instant-2-party-co-signed-channel",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/pen-products/xythum-instant-2-party-co-signed-channel.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Xythum GTM strategy (1)",
+    "permalink": "/Darkpool-PROTOCOL/layer2/XYTHUM GTM/xythum-gtm-strategy-1"
+  },
+  "next": {
+    "title": "Executive Summary",
+    "permalink": "/Protocol-AND-Team/executive-summary-2"
+  }
+}

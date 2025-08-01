@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/marketing-and-endorsements",
+  "title": "Marketting and endorsements",
+  "description": "Amount: $70,000.00",
+  "source": "@site/docs/UTILS/marketing-and-endorsements.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/marketing-and-endorsements",
+  "permalink": "/docs/UTILS/marketing-and-endorsements",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/marketing-and-endorsements.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Mainnet-Product-Testing",
+    "permalink": "/docs/UTILS/mainnet-product-testing"
+  },
+  "next": {
+    "title": "Marketing Campaign, Content Creation, Social media marketing, Community building, Media communication, Events, Sponsorships, Salaries",
+    "permalink": "/docs/UTILS/marketing-campaign-content-creation"
+  }
+}

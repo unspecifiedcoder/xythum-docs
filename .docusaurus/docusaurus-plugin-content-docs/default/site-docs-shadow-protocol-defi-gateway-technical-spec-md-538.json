@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/technical-spec",
+  "title": "Technical Spec",
+  "description": "| EDITED | 2024-10-27 |",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/technical-spec.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/technical-spec",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/technical-spec",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/defi-gateway/technical-spec.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Product RoadMap (Q4 2025 - Q4 2030)",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/product-roadmap-2025-2030"
+  },
+  "next": {
+    "title": "Use cases and target audience",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience"
+  }
+}

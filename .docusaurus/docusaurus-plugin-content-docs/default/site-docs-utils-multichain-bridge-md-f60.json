@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/multichain-bridge",
+  "title": "Multichain",
+  "description": "drawbacks: same tags",
+  "source": "@site/docs/UTILS/multichain-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/multichain-bridge",
+  "permalink": "/docs/UTILS/multichain-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/multichain-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "MISC",
+    "permalink": "/docs/UTILS/miscellaneous"
+  },
+  "next": {
+    "title": "New Bank",
+    "permalink": "/docs/UTILS/new-bank"
+  }
+}

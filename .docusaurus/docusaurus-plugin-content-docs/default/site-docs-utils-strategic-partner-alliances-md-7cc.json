@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/strategic-partner-alliances",
+  "title": "strategic partner alliances",
+  "description": "Amount: $50,000.00",
+  "source": "@site/docs/UTILS/strategic-partner-alliances.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/strategic-partner-alliances",
+  "permalink": "/docs/UTILS/strategic-partner-alliances",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/strategic-partner-alliances.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "STARGATE",
+    "permalink": "/docs/UTILS/stargate-bridge"
+  },
+  "next": {
+    "title": "THORCHAIN",
+    "permalink": "/docs/UTILS/thorchain"
+  }
+}

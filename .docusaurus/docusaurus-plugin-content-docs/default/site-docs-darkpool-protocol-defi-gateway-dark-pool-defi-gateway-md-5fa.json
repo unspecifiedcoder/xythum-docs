@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "title": "Dark pool based defi gateway",
+  "description": "Executive Summary",
+  "source": "@site/docs/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway.md",
+  "sourceDirName": "Darkpool-PROTOCOL/defi-gateway",
+  "slug": "/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "permalink": "/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/defi-gateway/dark-pool-defi-gateway.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Business Model and Revenue Streams",
+    "permalink": "/Darkpool-PROTOCOL/defi-gateway/business-model-revenue-streams-2"
+  },
+  "next": {
+    "title": "Executive Summary",
+    "permalink": "/Darkpool-PROTOCOL/defi-gateway/executive-summary"
+  }
+}

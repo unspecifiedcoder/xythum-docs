@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/ronin-bridge",
+  "title": "Ronin Bridge",
+  "description": "drawbacks: Censorship, Front-runned, Only EVM, centralised",
+  "source": "@site/docs/UTILS/ronin-bridge.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/ronin-bridge",
+  "permalink": "/docs/UTILS/ronin-bridge",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/ronin-bridge.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Poly Network",
+    "permalink": "/docs/UTILS/poly-network-bridge"
+  },
+  "next": {
+    "title": "Salaries and Wages",
+    "permalink": "/docs/UTILS/salaries-and-wages-1"
+  }
+}

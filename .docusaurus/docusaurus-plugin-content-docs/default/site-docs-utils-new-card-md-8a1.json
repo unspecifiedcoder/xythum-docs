@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/new-card",
+  "title": "New Card",
+  "description": "Balance Owed: 0",
+  "source": "@site/docs/UTILS/new-card.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/new-card",
+  "permalink": "/docs/UTILS/new-card",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/new-card.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "New Bank",
+    "permalink": "/docs/UTILS/new-bank"
+  },
+  "next": {
+    "title": "Nomad Bridge",
+    "permalink": "/docs/UTILS/nomad-bridge"
+  }
+}

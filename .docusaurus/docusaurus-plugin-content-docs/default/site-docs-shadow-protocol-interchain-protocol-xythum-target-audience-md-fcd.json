@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/xythum-target-audience",
+  "title": "Xythum target audience",
+  "description": "Crypto space is growing at a staggering rate, Q2 reports of 2025 state with 10 Million daily active users, entire web3 users is estimated to be of scale more than 500 million and expected to explode exponentially in coming years.",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-target-audience.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/xythum-target-audience",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-target-audience",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-target-audience.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Xythum Roadmap and Plan of Action [priority wise]",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-roadmap-and-plan-of-action"
+  },
+  "next": {
+    "title": "BNB CHAIN",
+    "permalink": "/docs/SHADOW-PROTOCOL/layer2/bnb-chain"
+  }
+}

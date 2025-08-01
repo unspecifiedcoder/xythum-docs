@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/onchain-synthetic-token-pools",
+  "title": "Onchain Synthetic Token Pools",
+  "description": "Amount: $2,500,000.00",
+  "source": "@site/docs/UTILS/onchain-synthetic-token-pools.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/onchain-synthetic-token-pools",
+  "permalink": "/docs/UTILS/onchain-synthetic-token-pools",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/onchain-synthetic-token-pools.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Office supplies and Equipment",
+    "permalink": "/docs/UTILS/office-supplies-equipment"
+  },
+  "next": {
+    "title": "Orbiter bridge",
+    "permalink": "/docs/UTILS/orbiter-bridge"
+  }
+}

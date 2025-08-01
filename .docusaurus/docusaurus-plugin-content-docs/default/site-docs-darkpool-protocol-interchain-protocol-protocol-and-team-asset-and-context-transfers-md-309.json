@@ -1,0 +1,24 @@
+{
+  "id": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers",
+  "title": "Asset And Xontext (context) Transfers ( 1  )",
+  "description": "Technical Specification: Xythum Protocol for Asset and Context Transfer",
+  "source": "@site/docs/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers.md",
+  "sourceDirName": "Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team",
+  "slug": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers",
+  "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/asset-and-context-transfers.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "architecture (1)",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/architecture"
+  },
+  "next": {
+    "title": "Communication b/w Nodes",
+    "permalink": "/Darkpool-PROTOCOL/interchain-protocol/Protocol_and_Team/communication-between-nodes"
+  }
+}

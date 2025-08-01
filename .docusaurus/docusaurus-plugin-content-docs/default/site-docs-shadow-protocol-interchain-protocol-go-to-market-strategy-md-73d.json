@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/go-to-market-strategy",
+  "title": "Go-to-Market Strategy and User Acquisition",
+  "description": "Our GTM strategy is built upon the following interconnected pillars:",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/go-to-market-strategy.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/go-to-market-strategy",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/go-to-market-strategy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/go-to-market-strategy.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Financial Projections and Key Performance Indicators (KPIs)",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/financial-projections"
+  },
+  "next": {
+    "title": "Market",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/market-overview"
+  }
+}

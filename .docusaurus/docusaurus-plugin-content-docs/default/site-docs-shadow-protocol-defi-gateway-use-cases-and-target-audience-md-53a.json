@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience",
+  "title": "Use cases and target audience",
+  "description": "Confidential Liquidity Provision & Swaps",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-github-org/xythum-docs/tree/main/docs/SHADOW-PROTOCOL/defi-gateway/use-cases-and-target-audience.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "xythumSidebar",
+  "previous": {
+    "title": "Technical Spec",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/technical-spec"
+  },
+  "next": {
+    "title": "Darkpool based hyper efficient interchain messaging protocol",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/hyper-efficient-interchain-messaging"
+  }
+}

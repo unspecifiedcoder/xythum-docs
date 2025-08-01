@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/community-building",
+  "title": "Community Building",
+  "description": "Amount: $50,000.00",
+  "source": "@site/docs/UTILS/community-building.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/community-building",
+  "permalink": "/docs/UTILS/community-building",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/community-building.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Communication b/w Nodes",
+    "permalink": "/docs/UTILS/communication-between-nodes"
+  },
+  "next": {
+    "title": "Company Registration, Legal Consulation, International Compliance",
+    "permalink": "/docs/UTILS/company-registration-legal-consultation"
+  }
+}

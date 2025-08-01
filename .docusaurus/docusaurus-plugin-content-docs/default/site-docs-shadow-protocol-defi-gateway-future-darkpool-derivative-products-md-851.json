@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/defi-gateway/future-darkpool-derivative-products",
+  "title": "Future Darkpool Derivative products",
+  "description": "A Hybrid Dark Pool and Private DeFi Gateway on RISEChain (1)",
+  "source": "@site/docs/SHADOW-PROTOCOL/defi-gateway/future-darkpool-derivative-products.md",
+  "sourceDirName": "SHADOW-PROTOCOL/defi-gateway",
+  "slug": "/SHADOW-PROTOCOL/defi-gateway/future-darkpool-derivative-products",
+  "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/future-darkpool-derivative-products",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/defi-gateway/future-darkpool-derivative-products.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Executive Summary",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/executive-summary"
+  },
+  "next": {
+    "title": "GTM STRATEGY AND USER ACQUISITION",
+    "permalink": "/docs/SHADOW-PROTOCOL/defi-gateway/gtm-strategy-user-acquisition"
+  }
+}

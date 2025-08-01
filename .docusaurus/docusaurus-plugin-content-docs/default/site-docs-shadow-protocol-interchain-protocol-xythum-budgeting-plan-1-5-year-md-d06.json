@@ -1,0 +1,24 @@
+{
+  "id": "SHADOW-PROTOCOL/interchain-protocol/xythum-budgeting-plan-1-5-year",
+  "title": "Xythum Budgeting plan (1.5 year runway, multiple fundraising)",
+  "description": "Accounts",
+  "source": "@site/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-budgeting-plan-1-5-year.md",
+  "sourceDirName": "SHADOW-PROTOCOL/interchain-protocol",
+  "slug": "/SHADOW-PROTOCOL/interchain-protocol/xythum-budgeting-plan-1-5-year",
+  "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-budgeting-plan-1-5-year",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-budgeting-plan-1-5-year.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Use Cases and Target Audience Deep Dive",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/use-cases-target-audience-deep-dive"
+  },
+  "next": {
+    "title": "Xythum Roadmap and Plan of Action [priority wise]",
+    "permalink": "/docs/SHADOW-PROTOCOL/interchain-protocol/xythum-roadmap-and-plan-of-action"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UTILS/international-compliance",
+  "title": "International Compliance",
+  "description": "Amount: $1,000.00",
+  "source": "@site/docs/UTILS/international-compliance.md",
+  "sourceDirName": "UTILS",
+  "slug": "/UTILS/international-compliance",
+  "permalink": "/docs/UTILS/international-compliance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/UTILS/international-compliance.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Intellectual Property and Trademark",
+    "permalink": "/docs/UTILS/intellectual-property-trademark"
+  },
+  "next": {
+    "title": "Layer zero",
+    "permalink": "/docs/UTILS/layer-zero"
+  }
+}
